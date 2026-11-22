@@ -596,6 +596,76 @@ button a{
 button a:hover{
   color: white;
 }
+/* ================= RESPONSIVE FIX ================= */
+
+/* medium desktops: buttons screenin purath pokaathirikkan */
+@media (max-width: 1399.98px){
+  .Login, .Login1{ left: 0; }
+}
+
+/* tablet & mobile navbar */
+@media (max-width: 991.98px){
+  nav{ height: auto; min-height: 70px; }
+
+  .navbar-brand{
+    margin-left: 0;
+    font-size: 30px !important;
+  }
+
+  .navbar-collapse{
+    max-height: calc(100vh - 80px);
+    overflow-y: auto;
+    padding-bottom: 10px;
+  }
+
+  .Login, .Login1{
+    left: 0;
+    margin-top: 8px;
+  }
+}
+
+/* tablet header */
+@media (max-width: 768px){
+  .logo{
+    height: 350px;
+    margin-top: 120px;
+  }
+  .herosection{
+    margin-top: -200px;
+    padding: 0 15px;
+  }
+  .per{ padding-top: 80px; }
+  .txt{ line-height: 30px; }
+  .txt h6{ font-size: 32px; }
+  .cln{ margin-top: 280px; }
+
+  /* filter buttons wrap aakan */
+  .cart-head, .cart-hd{ flex-wrap: wrap; justify-content: center; }
+}
+
+/* mobile header */
+@media (max-width: 480px){
+  .navbar-brand{ font-size: 26px !important; letter-spacing: 2px; }
+
+  .logo{
+    height: 260px;
+    margin-top: 100px;
+  }
+  .herosection{ margin-top: -140px; }
+  .per{ padding-top: 50px; letter-spacing: 2px; }
+  .txt{ line-height: 26px; }
+  .txt h6{ font-size: 22px; }
+  .txt h6 + p{ font-size: 12px; }
+  .cln{ margin-top: 260px; }
+}
+
+@media (max-width: 768px){
+  .cln{ margin-top: 320px; }
+}
+@media (max-width: 480px){
+  .cln{ margin-top: 330px; }
+  .txt p{ padding: 0 10px; }
+}
 
     </style>
         
