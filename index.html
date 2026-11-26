@@ -669,19 +669,16 @@ button a:hover{
 
 /* ===== NAV BUTTONS: always far right on desktop ===== */
 @media (min-width: 992px){
-  .navbar .navbar-nav{
-    flex-grow: 1;          /* ul full width edukkum */
-    align-items: center;
-  }
-  .Login{
-    left: 0 !important;
-    margin-left: auto;     /* ithaanu right side-ilekk thallunnath */
-  }
-  .Login1{
-    left: 0 !important;
-    margin-left: 8px;
-    margin-right: 20px;    /* screen edge-il ninn cheriya gap */
-  }
+  .navbar .navbar-nav{ align-items: center; }
+  .Login{ left: 0 !important; margin-left: 12px; }
+  .Login1{ left: 0 !important; margin-left: 8px; margin-right: 20px; }
+}
+nav ul, nav ul li{ list-style: none !important; padding-left: 0; }
+nav ul li::marker{ content: ""; font-size: 0; }
+
+
+@media (min-width: 992px){
+  .navbar .navbar-collapse{ justify-content: flex-end; }
 }
     </style>
         
@@ -705,7 +702,7 @@ button a:hover{
       <span class="navbar-toggler-icon"></span>
     </button>
     <div class="collapse navbar-collapse" id="navbarSupportedContent">
-      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
         <li class=" frs nav-item">
           <a class="  nav-link active" aria-current="page" href="#home"   style="color: rgb(100, 47, 9);"> Home</a>
         </li>
@@ -740,14 +737,17 @@ button a:hover{
       <button class="btn btn-outline-success" type="submit ms-5"> <a class="edit" href="login.html">BOOK NOW </a></button>
       </form>
  
-      <form class="d-flex Login1">
-        
+            <form class="d-flex Login1">
         <button class="btn btn-outline-success" type="submit"><a href="cart.html">🛒 </a></button>
       </form>
 
-  
+      </ul>   <!-- ith add cheyyuka -->
+
     </div>
   </div>
+</nav>
+  
+    
 </nav>
 
 
